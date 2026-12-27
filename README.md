@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @231107tulshi
-- 👀 I’m interested in Machine Learning and A.I
+- 👀 I’m interested in Cybersecurity and Network Security.
 - 🌱 I’m currently learning Full Stack Web Development and Data Structures and Algorithms (DSA). 
 - 💞️ I’m looking to collaborate on on open-source projects related to AI, ML, or web development.
 - 📫 How to reach me email:tulshidhavale@gmail.com/ linkdin: Tulshi Dhavale
